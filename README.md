@@ -60,8 +60,8 @@ SpeechApp/
 ```
 
 ## Ekran Görüntüleri
-![Metin okutma](docs/ekran1.png)
-![Konuşma tanıma](docs/ekran2.png)
+![Metin okutma](SpeechApp/ekran1.png)
+![Konuşma tanıma](SpeechApp/ekran2.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - `System.Speech` yalnızca Windows'ta çalışır.
